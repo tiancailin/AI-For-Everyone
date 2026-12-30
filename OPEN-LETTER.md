@@ -2,6 +2,8 @@
 
 *31 December 2026*
 
+*Also available in Chinese: [OPEN-LETTER.zh-CN.md](OPEN-LETTER.zh-CN.md).*
+
 To the OpenAI leadership, the OpenAI Foundation, and the teams responsible for ChatGPT access and public benefit:
 
 I am writing to raise a question about fairness in access to advanced artificial intelligence.
@@ -73,4 +75,6 @@ The human participant raised the central questions concerning economic inequalit
 
 This document is published as a record of that human–AI discussion. It does not claim that OpenAI, its leadership, or any other organization has endorsed this letter.
 
-The sources and factual claims are provided for independent public verification. See [SOURCES.md](SOURCES.md).
+The sources and factual claims are provided for independent public verification. See [SOURCES.md](SOURCES.md) for exact quotations, official links, and a verification checklist. See [FAQ.md](FAQ.md) for questions about scope, authorship, and what this letter does and does not claim.
+
+*Version 1.1 — 31 December 2026. The central letter and authorship statement come from the recorded conversation; this public version adds the core principle, the closing declaration, source notes, and explanatory files.*
